@@ -285,7 +285,7 @@ function App() {
             </a>
 
             <a
-              href="/resume.pdf"
+              href={`${import.meta.env.BASE_URL}resume.pdf`}
               className="secondary-btn"
               target="_blank"
               rel="noreferrer"
@@ -323,7 +323,7 @@ function App() {
           <div className="portrait-card">
             <div className="portrait-frame">
               <img
-                src="/images/profile.png"
+                src={`${import.meta.env.BASE_URL}images/profile.png`}
                 alt="Hareesh Gadegannavar"
               />
             </div>
@@ -376,7 +376,7 @@ function App() {
         operations and IoT-based solutions.
       </p>
 
-      <a href="/resume.pdf" target="_blank" rel="noreferrer"
+      <a href={`${import.meta.env.BASE_URL}resume.pdf`} target="_blank" rel="noreferrer"
          className="primary-btn">
         View My Resume <span>↗</span>
       </a>
