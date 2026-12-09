@@ -1,6 +1,6 @@
 # Hareesh Portfolio
 
-Live site: https://hareeshgadegannavar.github.io/hareesh-portfolio/
+Live site: [https://hareeshgadegannavar.github.io/hareesh-portfolio/](https://hareesh-portfolio-nu.vercel.app/)
 
 A personal portfolio built with React, Vite, Three.js, and Framer Motion.
 
