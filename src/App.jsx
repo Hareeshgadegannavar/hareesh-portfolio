@@ -519,7 +519,7 @@ function App() {
       <Phone size={20} aria-hidden="true" />
       <span>+91 96333 45220</span>
     </a>
-    <a href="https://www.linkedin.com/in/hareesh-gadegannavar" target="_blank" rel="noreferrer">
+    <a href="https://www.linkedin.com/in/hareesh-gadegannavar-46ba72311/" target="_blank" rel="noreferrer">
       <span aria-hidden="true"><SocialIcon type="linkedin" /></span>
       <span>LinkedIn</span>
     </a>
