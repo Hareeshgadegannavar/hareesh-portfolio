@@ -301,7 +301,7 @@ function App() {
     <SocialIcon type="github" />
   </a>
 
-  <a href="https://www.linkedin.com/in/hareesh-gadegannavar"
+  <a href="https://www.linkedin.com/in/hareesh-gadegannavar-46ba72311/"
      target="_blank" rel="noreferrer" aria-label="LinkedIn">
     <SocialIcon type="linkedin" />
   </a>
